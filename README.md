@@ -42,7 +42,7 @@ fun main() {
     ))
 
     println(PCSpecs(
-        link = "https://pcpartpicker.com/list/xTbjb2" // Go here for a more up-to-date PC Part Picker List
+        link = "https://pcpartpicker.com/user/HiItsDevin/saved/DWJQ6h" // Go here for a more up-to-date PC Part Picker List
     ))
 
 
