@@ -7,9 +7,8 @@ fun main() {
     println(AboutMe(
         name = "asojidev",
         preference = mutableListOf(
-            "they/them/xe/xem",
-            "gay",
-            "non-binary masc"
+            "he/him",
+            "gay"
         ),
         occupation = mutableListOf(
             "Hobbyist software developer",
