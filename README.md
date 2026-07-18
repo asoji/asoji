@@ -33,7 +33,6 @@ fun main() {
 
     println(Projects(
         projects = mutableListOf(
-            Pair("Softer Pastels",  "https://github.com/devOS-Sanity-Edition/SofterPastels"),
             Pair("Yiski",           "https://github.com/devOS-Sanity-Edition/yiski/"),
             Pair("EasyLogPlus",     "https://github.com/asoji/EasyLogPlus"),
             Pair("PopcornCounter",  "https://github.com/asoji/PopcornCounter"),
