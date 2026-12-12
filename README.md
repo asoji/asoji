@@ -15,8 +15,8 @@ fun main() {
             "UI/UX Designer"
         ),
         groups = mutableListOf(
-            "devOS: Sanity Edition [Lead Studio Head]",
-            "Tricky Tanuki Studios [owned by devOS: Sanity Edition]"
+            "asoji's dinner table",
+            "Formative Shade"
         ),
         languages = mutableListOf(
             "Kotlin",
